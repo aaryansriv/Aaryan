@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aaryan Srivastava — GenAI & Full-Stack Developer</title>
+  <meta name="description" content="Aaryan Srivastava, GenAI & Full-Stack Developer, Data Science at MUJ. A painted valley of the systems I've built, and the numbers my models moved.">
+  <meta property="og:title" content="Aaryan Srivastava — GenAI & Full-Stack Developer">
+  <meta property="og:description" content="Data Science at MUJ, GenAI Engineer. Mentara, Invu.ai, EnerSight, Deepija Telecom.">
+  <meta name="theme-color" content="#2F7FD8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Geist:wght@400;500;600;700&family=Gaegu:wght@400;700&family=Anton&family=Mrs+Saint+Delafield&display=swap">
+
+  <link rel="stylesheet" href="styles.css?v=20261017c">
+</head>
+<body>
+
+  <!-- ========== LOADING VEIL ========== -->
+  <div class="veil" id="veil"></div>
+
+  <!-- ========== TOP BAR ========== -->
+  <header class="bar">
+    <a href="#" class="logo">
+      <i>👋</i>
+      <span>Aaryan</span>
+    </a>
+    <div class="bar-right">
+      <div class="chip"><i class="live" style="--c:#4F9E4A"></i> <span>400 visitors</span></div>
+      <button class="chip theme-toggle" id="themeToggle"><span>🌙</span> Night</button>
+    </div>
+  </header>
+
+  <!-- ========== FLOATING BOTTOM DOCK ========== -->
+  <nav class="nav" id="mainNav">
+    <div class="ind"></div>
+    <a href="#home" class="on" data-section="home">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#journey" data-section="journey">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      <span>Journey</span>
+    </a>
+    <a href="#work" data-section="work">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+      <span>Work</span>
+    </a>
+    <a href="#about" data-section="about">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>About</span>
+    </a>
+    <a href="#contact" data-section="contact">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span>Contact</span>
+    </a>
+    <div class="sep"></div>
+    <a href="Aaryan_Srivastava_Schineder.pdf" target="_blank" class="cta">Resume ↗</a>
+  </nav>
+
+  <!-- ========== 1. VALLEY / HERO (Illustrated Landscape) ========== -->
+  <section class="valley" id="home">
+    <div class="stage" id="stage">
+      <div class="scene" id="heroScene">
+        <img class="bgp" src="images/valley.jpg?v=2" alt="Painted Ghibli Valley">
+
+        <!-- Ambient Airplane with towed banner -->
+        <div class="sky-plane" id="skyPlane">
+          <div class="plane-bob">
+            <svg class="plane-svg" viewBox="0 0 48 24" width="44" height="22">
+              <path d="M4 12 L28 12 L36 4 L42 4 L36 12 L42 12 L44 8 L46 8 L44 14 L34 14 L28 20 L22 20 L26 14 L10 14 Z" fill="#13233A"/>
+              <polygon points="4,12 2,10 0,12 2,14" fill="#FF6B4A"/>
+            </svg>
+            <div class="banner-tow">
+              <div class="banner-string"></div>
+              <div class="banner-cloth">welcome to my dream place ✈️</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flying birds flock -->
+        <div class="birds">
+          <div class="flock" style="--t:45s;top:15%">
+            <span style="left:0"><svg class="bird" viewBox="0 0 24 12"><path d="M2 6Q7 1 12 6Q17 1 22 6"/></svg></span>
+            <span style="left:30px;top:8px"><svg class="bird" viewBox="0 0 24 12"><path d="M2 6Q7 1 12 6Q17 1 22 6"/></svg></span>
+            <span style="left:15px;top:-5px"><svg class="bird" viewBox="0 0 24 12"><path d="M2 6Q7 1 12 6Q17 1 22 6"/></svg></span>
+          </div>
+          <div class="flock" style="--t:60s;--dl:-20s;top:12%">
+            <span style="left:0"><svg class="bird" viewBox="0 0 24 12"><path d="M2 6Q7 1 12 6Q17 1 22 6"/></svg></span>
+            <span style="left:25px;top:12px"><svg class="bird" viewBox="0 0 24 12"><path d="M2 6Q7 1 12 6Q17 1 22 6"/></svg></span>
+          </div>
+        </div>
+
+        <!-- Floating musical notes from the landscape -->
+        <div class="music-notes-emitter">
+          <span class="note n1">♪</span>
+          <span class="note n2">♫</span>
+          <span class="note n3">♩</span>
+        </div>
+
+        <!-- ── 2 Real Place Pins (university + internship building) ── -->
+        <div class="pin" style="left:19%;top:80%;--c:#FF6B4A" data-place="muj">
+          <b><span class="dot-status" style="background:#FF6B4A"></span> MUJ Jaipur <small>2022–26</small></b>
+        </div>
+        <div class="pin" style="left:74%;top:80%;--c:#2F7FD8" data-place="deepija">
+          <b><span class="dot-status" style="background:#2F7FD8"></span> Deepija Telecom <small>2026</small></b>
+        </div>
+
+        <!-- Hint arrow -->
+        <div class="hint" style="left:38%;top:78%">
+          click a place →
+        </div>
+
+        <div class="shade"></div>
+      </div>
+
+      <!-- Hero copy -->
+      <div class="hero-copy" id="heroCopy">
+        <p class="hey">👋 hey, I'm Aaryan</p>
+        <h1>
+          <span class="ln"><span style="--dl:1.7s">Engineering AI so you</span></span>
+          <span class="ln"><span style="--dl:1.9s">don't <span class="rq" style="--b:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 200 60%27 preserveAspectRatio=%27none%27%3E%3Cpath d=%27M7 33C18 12 58 8 108 9c42 1 78-2 87 14 5 11-4 24-35 27-40 4-100 5-137 1C6 49 1 43 7 33z%27 fill=%27%23FFD23F%27/%3E%3C/svg%3E')">rage quit.<svg viewBox="0 0 200 30" class="rage-svg"><path d="M10 18C40 8 80 6 120 10s60 8 80 4"/></svg></span></span></span>
+        </h1>
+        <p class="sub">GenAI & Full-Stack Developer. B.Tech Data Science @ Manipal University Jaipur.<br>Building low-latency RAG engines, conversational platforms, and production ML pipelines.</p>
+      </div>
+
+      <!-- Bottom scroll cue -->
+      <div class="scroll-cue">
+        scroll to fly in
+        <i></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 2. STORY — "How I got here" ========== -->
+  <section class="story" id="story">
+    <!-- Authentic Deckle Torn Paper Bridge from Valley Hero into Story Paper -->
+    <div class="story-torn-edge" aria-hidden="true">
+      <svg viewBox="0 0 1440 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,32 L0,14 L18,17 L36,12 L54,16 L72,11 L90,15 L108,18 L126,13 L144,16 L162,11 L180,15 L198,12 L216,17 L234,14 L252,18 L270,12 L288,16 L306,11 L324,15 L342,13 L360,18 L378,14 L396,11 L414,16 L432,13 L450,17 L468,12 L486,15 L504,18 L522,13 L540,16 L558,11 L576,15 L594,13 L612,17 L630,12 L648,16 L666,14 L684,18 L702,12 L720,15 L738,11 L756,16 L774,13 L792,17 L810,12 L828,16 L846,14 L864,18 L882,12 L900,16 L918,11 L936,15 L954,13 L972,17 L990,12 L1008,16 L1026,14 L1044,18 L1062,12 L1080,16 L1098,11 L1116,15 L1134,13 L1152,17 L1170,12 L1188,16 L1206,14 L1224,18 L1242,12 L1260,16 L1278,11 L1296,15 L1314,13 L1332,17 L1350,12 L1368,16 L1386,14 L1404,18 L1422,12 L1440,15 L1440,32 Z" fill="#FFF8EC"/>
+      </svg>
+    </div>
+
+    <div class="story-pin">
+      <div class="wrap">
+        <div class="story-layout">
+          <!-- Left Column: Story Editorial Copy -->
+          <div class="story-left">
+            <p class="kicker">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 14.93V17a1 1 0 0 1-2 0v-.07A7.003 7.003 0 0 1 5.07 11H5a1 1 0 0 1 0-2h.07A7.003 7.003 0 0 1 11 3.07V3a1 1 0 0 1 2 0v.07A7.003 7.003 0 0 1 18.93 9H19a1 1 0 0 1 0 2h-.07A7.003 7.003 0 0 1 13 16.93z"/></svg>
+              How I got here
+            </p>
+            <p class="tell" id="storyTell">
+              <span class="w">I</span> <span class="w">started</span> <span class="w">in</span>
+              <span class="w hl b-sky annot-gear">data science<span class="gear-icon">⚙️</span></span><span class="w">,</span>
+              <span class="w">learning</span>
+              <span class="w annot-oval">
+                <svg class="oval-svg" viewBox="0 0 160 50"><ellipse cx="80" cy="25" rx="76" ry="20" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="350" stroke-dashoffset="350"/></svg>
+                how models think.
+              </span>
+              <span class="w">Then</span> <span class="w">I</span> <span class="w">got</span>
+              <span class="w">obsessed</span> <span class="w">with</span>
+              <span class="w hl b-sun">shipping real AI products</span>
+              <span class="w">that</span> <span class="w">people</span> <span class="w">love.</span>
+              <span class="w">So</span> <span class="w">I</span>
+              <span class="w">bridged</span> <span class="w">the</span> <span class="w">gap</span>
+              <span class="w">between</span>
+              <span class="w hl b-lilac annot-asterisk">GenAI & full-stack<span class="asterisk-icon">✱</span></span><span class="w">,</span>
+              <span class="w">and</span> <span class="w">I've</span> <span class="w">been</span>
+              <span class="w">eliminating</span>
+              <span class="w hl b-coral">latency & hallucinations</span>
+              <span class="w">ever</span> <span class="w">since.</span>
+            </p>
+          </div>
+
+          <!-- Right Column: Interactive Sticky Notes Column (Completely Separated!) -->
+          <div class="story-right">
+            <div class="notes-meta">
+              <span class="move-hint">
+                these notes move :)
+                <svg viewBox="0 0 36 24" width="28" height="18"><path d="M4 12 Q20 4 30 16 M24 16 L30 16 L30 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <button class="shake-btn" id="shakeNotesBtn" title="Shake sticky notes">shake notes ✨</button>
+            </div>
+
+            <div class="notes-board" id="notesBoard">
+              <div class="sticky" id="sticky1" style="--r:-3.5deg;--sc:#FFE98A">
+                MUJ Data Science '26.<br>Oracle GenAI Certified.<br>7.25 CGPA.
+                <small>CLASS OF 2026</small>
+              </div>
+              <div class="sticky" id="sticky2" style="--r:2.5deg;--sc:#FFB8B8">
+                Deepija Telecom SDE Intern.<br>Automated CRM & 45% faster reports.
+                <small>GENAI AUTOMATION</small>
+              </div>
+              <div class="sticky" id="sticky3" style="--r:-2deg;--sc:#B8D4FF">
+                Shipped AI systems:
+                <div class="st-lg">
+                  <span class="pill-chip" style="background:#2F7FD8;color:#fff">Mentara</span>
+                  <span class="pill-chip" style="background:#9333EA;color:#fff">Invu.ai</span>
+                  <span class="pill-chip" style="background:#FF6B4A;color:#fff">EnerSight</span>
+                </div>
+                <small>RAG & LLM ENGINES</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clean Subtle Paper Seam: Story → Journey -->
+  <div class="torn-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 24" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,24 L0,12 Q60,18 120,10 T240,16 T360,10 T480,18 T600,10 T720,16 T840,10 T960,18 T1080,10 T1200,16 T1320,10 T1440,14 L1440,24 Z" fill="#FFF1D9"/>
+    </svg>
+  </div>
+
+  <!-- ========== 3. JOURNEY — Interactive Map ========== -->
+  <section class="journey" id="journey">
+    <div class="j-track" style="height:420vh">
+      <div class="j-pin">
+        <div class="j-fade"></div>
+        <div class="j-head">
+          <div class="sec-head">
+            <p class="kicker">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/></svg>
+              The journey
+            </p>
+            <h2>Data science by degree, AI engineer by obsession.</h2>
+            <p>Eight milestones between Lucknow, Jaipur, and Hyderabad. Scroll to walk the path.</p>
+          </div>
+        </div>
+
+        <!-- Map area -->
+        <div class="mapview" id="mapView">
+          <div class="world3" id="world3">
+            <svg class="map-bg" viewBox="0 0 1200 800" style="position:absolute;inset:0;width:100%;height:100%">
+              <defs>
+                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(19,35,58,0.06)" stroke-width="1"/>
+                </pattern>
+                <pattern id="grid2" width="120" height="120" patternUnits="userSpaceOnUse">
+                  <path d="M 120 0 L 0 0 0 120" fill="none" stroke="rgba(19,35,58,0.1)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="#F4EFDF"/>
+              <rect width="100%" height="100%" fill="url(#grid)"/>
+              <rect width="100%" height="100%" fill="url(#grid2)"/>
+              <path d="M0 400 Q300 380 600 400 T1200 380" fill="none" stroke="#D4B896" stroke-width="6" opacity="0.6"/>
+              <path d="M600 0 Q580 200 600 400 T620 800" fill="none" stroke="#9FC5E8" stroke-width="4" opacity="0.5"/>
+              <ellipse cx="850" cy="450" rx="90" ry="55" fill="#D4E8C4" opacity="0.5"/>
+              <ellipse cx="320" cy="560" rx="70" ry="45" fill="#D4E8C4" opacity="0.4"/>
+              <g opacity="0.16">
+                <rect x="220" y="580" width="30" height="30" fill="#9E8E7E"/>
+                <rect x="340" y="470" width="35" height="40" fill="#9E8E7E"/>
+                <rect x="470" y="340" width="30" height="45" fill="#9E8E7E"/>
+                <rect x="620" y="320" width="28" height="38" fill="#9E8E7E"/>
+                <rect x="760" y="310" width="40" height="45" fill="#9E8E7E"/>
+                <rect x="860" y="280" width="30" height="40" fill="#9E8E7E"/>
+                <rect x="940" y="340" width="35" height="30" fill="#9E8E7E"/>
+                <rect x="840" y="450" width="30" height="35" fill="#9E8E7E"/>
+              </g>
+              <path id="journeyPath" d="M190 620 C260 560 300 500 350 470 S460 370 500 340 S610 290 650 330 S760 310 800 340 S890 290 940 330 S880 440 850 470" fill="none" stroke="#2F7FD8" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8 6" opacity="0.8"/>
+            </svg>
+
+            <!-- Map pins -->
+            <div class="mk" style="left:190px;top:620px;--c:#FF6B4A" data-idx="0">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#FF6B4A;color:#fff;display:grid;place-items:center;font-weight:800;font-size:11px">LPS</span></div>
+              <span class="nm">Lucknow School</span><span class="dot" style="--c:#FF6B4A"></span>
+            </div>
+            <div class="mk" style="left:350px;top:470px;--c:#2F7FD8" data-idx="1">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#2F7FD8;color:#fff;display:grid;place-items:center;font-weight:800;font-size:10px">MUJ</span></div>
+              <span class="nm">MUJ Jaipur</span>
+            </div>
+            <div class="mk" style="left:500px;top:340px;--c:#FFD23F" data-idx="2">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#FFD23F;color:#13233A;display:grid;place-items:center;font-weight:800;font-size:11px">IPR</span></div>
+              <span class="nm">IDEA2IPR Top 20</span>
+            </div>
+            <div class="mk" style="left:650px;top:330px;--c:#E2231A" data-idx="3">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#E2231A;color:#fff;display:grid;place-items:center;font-weight:800;font-size:9px">OCI</span></div>
+              <span class="nm">Oracle GenAI</span>
+            </div>
+            <div class="mk" style="left:800px;top:340px;--c:#4F9E4A" data-idx="4">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#4F9E4A;color:#fff;display:grid;place-items:center;font-weight:800;font-size:9px">RAG</span></div>
+              <span class="nm">Mentara Engine</span>
+            </div>
+            <div class="mk" style="left:940px;top:330px;--c:#B7A2FF" data-idx="5">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#B7A2FF;color:#13233A;display:grid;place-items:center;font-weight:800;font-size:9px">VOX</span></div>
+              <span class="nm">Invu.ai</span>
+            </div>
+            <div class="mk" style="left:910px;top:400px;--c:#3B82F6" data-idx="6">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#3B82F6;color:#fff;display:grid;place-items:center;font-weight:800;font-size:9px">XGB</span></div>
+              <span class="nm">EnerSight</span>
+            </div>
+            <div class="mk" style="left:850px;top:470px;--c:#FF6B4A" data-idx="7">
+              <div class="pinhead"><svg viewBox="0 0 52 64"><path d="M26 62C26 62 48 38 48 22A22 22 0 0 0 4 22c0 16 22 40 22 40z" fill="var(--c)"/></svg><span class="lg" style="background:#FF6B4A;color:#fff;display:grid;place-items:center;font-weight:800;font-size:9px">DEP</span></div>
+              <span class="nm">Deepija Telecom</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Journey card popup -->
+        <div class="jcard" id="jcard">
+          <div class="jc-in">
+            <div class="jc-top" style="--c:#FF6B4A">
+              <div class="tile"><span style="font-size:20px">🎓</span></div>
+              <p><b id="jcName">Select a milestone</b><span id="jcDate">2021 → 2026</span></p>
+              <em id="jcIdx">—</em>
+            </div>
+            <div class="jc-bd">
+              <h3 id="jcTitle">Scroll to explore the journey.</h3>
+              <p class="txt" id="jcTxt">Each stop tells a piece of my path — from data science fundamentals at MUJ to production GenAI systems and software engineering.</p>
+              <ul class="jc-stats" id="jcStats"></ul>
+              <div class="jc-act">
+                <a href="#work" class="cbtn" style="--c:#2F7FD8;text-decoration:none;display:inline-block">View shipped work →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compass -->
+        <div class="compass" id="compass">
+          <svg viewBox="0 0 108 108">
+            <circle cx="54" cy="54" r="50" fill="none" stroke="rgba(19,35,58,0.1)" stroke-width="1"/>
+            <text x="54" y="14" text-anchor="middle" fill="var(--ink)" font-size="12" font-weight="700" font-family="var(--sans)">N</text>
+            <text x="98" y="58" text-anchor="middle" fill="rgba(19,35,58,0.4)" font-size="11" font-family="var(--sans)">E</text>
+            <text x="54" y="102" text-anchor="middle" fill="rgba(19,35,58,0.4)" font-size="11" font-family="var(--sans)">S</text>
+            <text x="10" y="58" text-anchor="middle" fill="rgba(19,35,58,0.4)" font-size="11" font-family="var(--sans)">W</text>
+            <g class="needle">
+              <polygon points="54,20 50,54 58,54" fill="#FF6B4A"/>
+              <polygon points="54,88 50,54 58,54" fill="#2F7FD8"/>
+              <circle cx="54" cy="54" r="5" fill="#fff" stroke="rgba(19,35,58,0.15)" stroke-width="1"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Timeline -->
+        <div class="jtl" id="jtl">
+          <ol>
+            <li><button class="dot-btn on" data-idx="0" style="--c:#FF6B4A"></button></li>
+            <li><button class="dot-btn" data-idx="1" style="--c:#2F7FD8"></button></li>
+            <li><button class="dot-btn" data-idx="2" style="--c:#FFD23F"></button></li>
+            <li><button class="dot-btn" data-idx="3" style="--c:#E2231A"></button></li>
+            <li><button class="dot-btn" data-idx="4" style="--c:#4F9E4A"></button></li>
+            <li><button class="dot-btn" data-idx="5" style="--c:#B7A2FF"></button></li>
+            <li><button class="dot-btn" data-idx="6" style="--c:#3B82F6"></button></li>
+            <li><button class="dot-btn" data-idx="7" style="--c:#FF6B4A"></button></li>
+          </ol>
+          <span class="yr">2021 → 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Torn Paper Divider: Journey → Work (paper = --paper #FFF8EC) -->
+  <div class="torn-divider">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,80 L0,38 C16,44 30,28 52,34 C74,40 84,58 108,52 C132,46 140,28 166,33 C192,38 200,58 228,53 C256,48 264,28 292,34 C320,40 328,60 358,54 C388,48 396,28 426,33 C456,38 464,60 496,54 C528,48 536,26 568,32 C600,38 608,60 642,54 C676,48 682,26 716,32 C750,38 756,60 792,54 C828,48 834,28 870,34 C906,40 912,62 950,56 C988,50 994,28 1032,34 C1070,40 1076,62 1116,56 C1156,50 1162,28 1202,34 C1242,40 1248,62 1286,56 C1324,50 1342,30 1370,36 C1398,42 1420,60 1440,55 L1440,80 Z" fill="#FFF8EC"/>
+    </svg>
+  </div>
+
+  <!-- ========== 4. SELECTED WORK — 3D Isometric Card Box ========== -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/></svg>
+          Selected work
+        </p>
+        <h2>Things I shipped that moved numbers.</h2>
+        <p>Production AI engines, full-stack platforms, and data pipelines with measurable impact. Click any card to open the case study.</p>
+      </div>
+    </div>
+
+    <div class="box-track">
+      <div class="box-stage">
+        <!-- 3D Box Container -->
+        <div class="box-fit" id="boxFit">
+          <!-- 3D Box Lid (lifts & disappears on scroll) -->
+          <div class="box-lid" id="boxLid"></div>
+
+          <div class="work-cards" id="workCards">
+            
+            <!-- Card 1: Mentara -->
+            <div class="wk" style="--bg:linear-gradient(135deg,#2F7FD8,#1A5A9E);--glow:rgba(47,127,216,0.4)" data-idx="0">
+              <div class="wk-top"><span class="wk-tag">AI WEB ENGINE</span></div>
+              <div>
+                <div class="wk-big">&lt;500ms</div>
+                <div class="wk-sub">Latency on real-time conversational search</div>
+              </div>
+              <div class="wk-bk">
+                <p class="wb-k">Mentara Search Engine</p>
+                <ul class="wb-n">
+                  <li><b>&lt;500ms</b><span>end-to-end response time</span></li>
+                  <li><b>+45%</b><span>query resolution accuracy</span></li>
+                  <li><b>+25%</b><span>longer user sessions (Brave API)</span></li>
+                </ul>
+                <p class="wb-go">Read full case study ↗</p>
+              </div>
+            </div>
+
+            <!-- Card 2: Invu.ai -->
+            <div class="wk" style="--bg:linear-gradient(135deg,#9333EA,#6B21A8);--glow:rgba(147,51,234,0.4)" data-idx="1">
+              <div class="wk-top"><span class="wk-tag">VOICE AI PLATFORM</span></div>
+              <div>
+                <div class="wk-big">+40%</div>
+                <div class="wk-sub">Candidate readiness score uplift</div>
+              </div>
+              <div class="wk-bk">
+                <p class="wb-k">Invu.ai Interview Simulator</p>
+                <ul class="wb-n">
+                  <li><b>+60%</b><span>realism via Fluent Voice (Vapi.ai)</span></li>
+                  <li><b>+25%</b><span>recruiter reply rates with cold RAG</span></li>
+                </ul>
+                <p class="wb-go">Read full case study ↗</p>
+              </div>
+            </div>
+
+            <!-- Card 3: Deepija Telecom -->
+            <div class="wk" style="--bg:linear-gradient(135deg,#FF6B4A,#E04F2E);--glow:rgba(255,107,74,0.4)" data-idx="2">
+              <div class="wk-top"><span class="wk-tag">ENTERPRISE GENAI</span></div>
+              <div>
+                <div class="wk-big">30%</div>
+                <div class="wk-sub">Reduction in manual query handling</div>
+              </div>
+              <div class="wk-bk">
+                <p class="wb-k">Deepija Telecom Automation</p>
+                <ul class="wb-n">
+                  <li><b>30%</b><span>manual CRM query reduction</span></li>
+                  <li><b>45%</b><span>faster AI report delivery pipeline</span></li>
+                  <li><b>CI/CD</b><span>automated Git deployments</span></li>
+                </ul>
+                <p class="wb-go">Read full case study ↗</p>
+              </div>
+            </div>
+
+            <!-- Card 4: EnerSight -->
+            <div class="wk dark" style="--bg:linear-gradient(135deg,#13233A,#0F172A);--glow:rgba(79,158,74,0.3)" data-idx="3">
+              <div class="wk-top"><span class="wk-tag">ML & DATA PIPELINE</span></div>
+              <div>
+                <div class="wk-mid">EnerSight</div>
+                <div class="wk-sub">Energy forecasting & Isolation Forest anomaly intelligence</div>
+              </div>
+              <div class="wk-bk">
+                <p class="wb-k">Large-scale Time Series</p>
+                <ul class="wb-l">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>XGBoost & LightGBM forecasting</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Isolation Forest anomaly detection</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>SHAP-based model explainability</li>
+                </ul>
+                <p class="wb-go">Read full case study ↗</p>
+              </div>
+            </div>
+
+            <!-- Card 5: Core Stack & Achievements -->
+            <div class="wk light" style="--bg:linear-gradient(135deg,#FFF8EC,#FFE4B5);--glow:rgba(255,210,63,0.3)" data-idx="4">
+              <div class="wk-top"><span class="wk-tag">CREDENTIALS</span></div>
+              <div>
+                <div class="wk-hand">Oracle Certified</div>
+                <div class="wk-sub">GenAI Professional · IDEA2IPR Top 20 · Advanced ML.</div>
+              </div>
+              <div class="wk-bk">
+                <p class="wb-k">Technical Mastery</p>
+                <ul class="wb-l">
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>LangChain, LangGraph, PyTorch</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>FastAPI, Next.js, Django</li>
+                  <li><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Kafka, Spark, ETL, SQL</li>
+                </ul>
+                <p class="wb-go">View credentials ↗</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Numbered Tab Switcher (01 - 05) -->
+        <div class="wk-tabs" id="wkTabs">
+          <button class="tab-btn on" data-idx="0">01 Mentara</button>
+          <button class="tab-btn" data-idx="1">02 Invu.ai</button>
+          <button class="tab-btn" data-idx="2">03 Deepija</button>
+          <button class="tab-btn" data-idx="3">04 EnerSight</button>
+          <button class="tab-btn" data-idx="4">05 Credentials</button>
+        </div>
+
+        <!-- Work section info overlay -->
+        <div class="box-info" id="boxInfo">
+          <p class="bi-k" style="--c:var(--coral)">THE WORK</p>
+          <h3>5 systems. Real impact.</h3>
+          <p class="bi-p">From sub-500ms voice RAG engines to enterprise CRM automation — every project here shipped with production reliability and measurable business impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4B. BRANDS & WEBSITES — Horizontal Draggable Carousel ========== -->
+  <section class="brands-section" id="brands">
+    <div class="wrap">
+      <div class="sec-head-row">
+        <div class="sec-head">
+          <p class="kicker">
+            <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+            Shipped Interfaces
+          </p>
+          <h2>Brands, web apps & autonomous agents.</h2>
+          <p>Drag or use the arrow buttons to explore live interfaces.</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="arrow-btn" id="caroPrev" aria-label="Previous">←</button>
+          <button class="arrow-btn" id="caroNext" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-outer" id="caroTrack">
+      <!-- Card 1 -->
+      <div class="browser-card">
+        <div class="tape-strip"></div>
+        <div class="tilted-badge new-badge">new ↗</div>
+        <div class="browser-header">
+          <span class="b-dot red"></span><span class="b-dot yellow"></span><span class="b-dot green"></span>
+          <div class="b-url">mentara.ai/engine</div>
+        </div>
+        <div class="browser-body" style="background: linear-gradient(135deg, #1E293B, #0F172A); color: #fff;">
+          <div class="b-mock-hero">
+            <span class="b-tag" style="background:#2F7FD8">RAG SEARCH</span>
+            <h4>Mentara Engine</h4>
+            <p>Real-time neural search with &lt;500ms streaming responses and multi-turn contextual RAG.</p>
+            <div class="b-mock-ui">
+              <div class="b-chat-bubble user">"Compare XGBoost vs LightGBM on time-series"</div>
+              <div class="b-chat-bubble ai">⚡ Synthesizing 14 sources via Brave API...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="browser-card">
+        <div class="tape-strip tape-purple"></div>
+        <div class="tilted-badge ai-badge">made with AI ↗</div>
+        <div class="browser-header">
+          <span class="b-dot red"></span><span class="b-dot yellow"></span><span class="b-dot green"></span>
+          <div class="b-url">invu.ai/interview</div>
+        </div>
+        <div class="browser-body" style="background: linear-gradient(135deg, #2E1065, #1E1B4B); color: #fff;">
+          <div class="b-mock-hero">
+            <span class="b-tag" style="background:#9333EA">VOICE AI</span>
+            <h4>Invu.ai Mock Interviewer</h4>
+            <p>Real-time voice simulation with Vapi.ai acoustic model, instant feedback & scoring.</p>
+            <div class="b-waveform">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="browser-card">
+        <div class="tape-strip tape-green"></div>
+        <div class="tilted-badge data-badge">99.2% acc ↗</div>
+        <div class="browser-header">
+          <span class="b-dot red"></span><span class="b-dot yellow"></span><span class="b-dot green"></span>
+          <div class="b-url">enersight.energy/bi</div>
+        </div>
+        <div class="browser-body" style="background: linear-gradient(135deg, #064E3B, #022C22); color: #fff;">
+          <div class="b-mock-hero">
+            <span class="b-tag" style="background:#10B981">ENERGY FORECASTING</span>
+            <h4>EnerSight Analytics</h4>
+            <p>SHAP-explainable forecasting & Isolation Forest anomaly intelligence dashboard.</p>
+            <div class="b-chart-bars">
+              <div style="height:45%"></div><div style="height:70%"></div><div style="height:90%"></div><div style="height:78%"></div><div style="height:98%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="browser-card">
+        <div class="tape-strip tape-orange"></div>
+        <div class="tilted-badge auto-badge">-30% queries ↗</div>
+        <div class="browser-header">
+          <span class="b-dot red"></span><span class="b-dot yellow"></span><span class="b-dot green"></span>
+          <div class="b-url">deepija.internal/crm</div>
+        </div>
+        <div class="browser-body" style="background: linear-gradient(135deg, #7C2D12, #431407); color: #fff;">
+          <div class="b-mock-hero">
+            <span class="b-tag" style="background:#FF6B4A">ENTERPRISE CRM</span>
+            <h4>Deepija GenAI CRM</h4>
+            <p>Automated customer query resolution and Gmail App Password SMTP report pipeline.</p>
+            <div class="b-mock-pipeline">
+              <span>Webhook</span> → <span>LLM Router</span> → <span>SMTP Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Torn Paper Divider: Brands → Process (paper = --paper #FFF8EC) -->
+  <div class="torn-divider">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,80 L0,46 C20,52 36,36 58,42 C80,48 90,66 114,60 C138,54 148,34 174,40 C200,46 208,68 236,62 C264,56 272,34 300,40 C328,46 336,66 366,60 C396,54 404,32 432,38 C460,44 468,66 498,60 C528,54 536,30 566,36 C596,42 604,64 634,58 C664,52 672,28 704,34 C736,40 742,64 776,58 C810,52 816,28 850,34 C884,40 890,64 926,58 C962,52 968,28 1004,34 C1040,40 1044,64 1082,58 C1120,52 1124,28 1162,34 C1200,40 1204,62 1240,56 C1276,50 1290,28 1318,34 C1346,40 1366,62 1392,58 C1418,54 1430,36 1440,42 L1440,80 Z" fill="#FFF8EC"/>
+    </svg>
+  </div>
+
+  <!-- ========== 5. PROCESS — "How I work" (Sine Wave) ========== -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/></svg>
+          How I work
+        </p>
+        <h2>I start with the data, then engineer the intelligence.</h2>
+        <p>The architecture behind Mentara and Invu.ai, step by step. How I build fast, production-grade AI systems.</p>
+      </div>
+
+      <div class="proc-line" id="procLine">
+        <svg viewBox="0 0 1100 400" preserveAspectRatio="none">
+          <path class="ln-bg" d="M 40 320 C 140 320, 160 90, 240 90 S 320 320, 400 320 S 480 90, 560 90 S 640 320, 720 320 S 800 90, 880 90 S 960 320, 1040 320" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path class="ln-fill" id="procFill" d="M 40 320 C 140 320, 160 90, 240 90 S 320 320, 400 320 S 480 90, 560 90 S 640 320, 720 320 S 800 90, 880 90 S 960 320, 1040 320" stroke="var(--ink)" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </svg>
+
+        <div class="pnode" style="left:5%;top:74%" data-delay="0">
+          <div class="dot" style="--c:#FFD23F"></div>
+          <b>Understand the data</b>
+          <span>SQL profiling, missing-value handling & outliers.</span>
+        </div>
+        <div class="pnode up" style="left:22%;top:18%" data-delay="1">
+          <b>Architect the RAG</b>
+          <span>Hybrid search & live Brave API augmentation.</span>
+          <div class="dot" style="--c:#2F7FD8"></div>
+        </div>
+        <div class="pnode" style="left:38%;top:74%" data-delay="2">
+          <div class="dot" style="--c:#FF6B4A"></div>
+          <b>Model & prompt chaining</b>
+          <span>OpenRouter, LangGraph & few-shot workflows.</span>
+        </div>
+        <div class="pnode up" style="left:53%;top:18%" data-delay="3">
+          <b>Sub-second latency</b>
+          <span>Streaming tokens & Fluent Voice with Vapi.ai.</span>
+          <div class="dot" style="--c:#9333EA"></div>
+        </div>
+        <div class="pnode" style="left:68%;top:74%" data-delay="4">
+          <div class="dot" style="--c:#4F9E4A"></div>
+          <b>Validate & explain</b>
+          <span>Isolation Forest & SHAP explainability.</span>
+        </div>
+        <div class="pnode up" style="left:82%;top:18%" data-delay="5">
+          <b>CI/CD deployment</b>
+          <span>Inngest async workers, Docker & Git pipelines.</span>
+          <div class="dot" style="--c:#2F7FD8"></div>
+        </div>
+        <div class="pnode" style="left:96%;top:74%" data-delay="6">
+          <div class="dot" style="--c:#FF6B4A"></div>
+          <b>Measure real impact</b>
+          <span>&lt;500ms latency, +45% query resolution.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6. FLAGSHIP APP & HATS — "My project" ========== -->
+  <section class="ll" id="mentara">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">My project</p>
+        <h2>I built my own AI engine.</h2>
+      </div>
+      <div class="ll-rev-track">
+        <div class="ll-rev-pin">
+          <div class="wrap">
+            <p class="tell ll-tell" id="llTell">
+              <span class="w">I</span> <span class="w">got</span> <span class="w">tired</span> <span class="w">of</span>
+              <span class="w hl b-sun">slow, hallucinating search.</span>
+              <span class="w">So</span> <span class="w">I</span> <span class="w">built</span>
+              <span class="w"><span class="ll-ic fm">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#2F7FD8"/><path d="M12 6v12M6 12h12" stroke="#fff" stroke-width="2.5"/></svg>
+              </span></span>
+              <span class="w hl b-lilac">Mentara.</span>
+              <span class="w">It's</span> <span class="w">like</span>
+              <span class="w"><span class="ll-ic" style="--rc:#34C759">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#34C759"/><circle cx="12" cy="12" r="5" fill="#fff"/></svg>
+              </span></span>
+              <span class="w">Perplexity,</span> <span class="w">but</span>
+              <span class="w">for</span>
+              <span class="w hl b-coral">autonomous workflows:</span>
+              <span class="w"><span class="ll-ic ll-loc" style="--rc:#FF6B4A">
+                <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#FF6B4A"/></svg>
+              </span></span>
+              <span class="w">sub-500ms</span>
+              <span class="w">latency,</span>
+              <span class="w">live</span> <span class="w">web</span> <span class="w">augmentation</span>
+              <span class="w">via</span> <span class="w">Brave</span> <span class="w">Search,</span>
+              <span class="w">and</span> <span class="w">deep</span>
+              <span class="w">multi-turn</span>
+              <span class="w">RAG</span> <span class="w">reasoning.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hats Timeline (Every Hat I Wore to Ship It) -->
+      <div class="ll-roles" id="llRoles">
+        <p class="ll-roles-k">EVERY HAT I WORE TO SHIP IT</p>
+        <ol>
+          <li style="--d:0">
+            <i class="hat">
+              <svg viewBox="0 0 64 48" width="60">
+                <ellipse cx="32" cy="36" rx="22" ry="6" fill="#13233A"/>
+                <path d="M14 34 Q32 20 50 34 L48 24 Q32 14 16 24 Z" fill="#1A365D"/>
+                <path d="M12 34 Q32 44 52 34 Q40 40 12 34" fill="#D4AF37"/>
+                <circle cx="32" cy="25" r="4" fill="#FFD23F"/>
+              </svg>
+            </i>
+            <b>Architect</b>
+            <span>Designed the async Inngest & Supabase pipeline.</span>
+          </li>
+          <li style="--d:1">
+            <i class="hat">
+              <svg viewBox="0 0 64 48" width="60">
+                <path d="M12 34 Q32 10 52 34 Z" fill="#FF6B4A" stroke="#E04F2E" stroke-width="1.5"/>
+                <rect x="8" y="32" width="48" height="6" rx="3" fill="#E04F2E"/>
+                <rect x="29" y="14" width="6" height="18" rx="2" fill="#FFA08A"/>
+              </svg>
+            </i>
+            <b>AI Engineer</b>
+            <span>Fine-tuned prompts, LangGraph & vector embeddings.</span>
+          </li>
+          <li style="--d:2">
+            <i class="hat">
+              <svg viewBox="0 0 64 48" width="60">
+                <ellipse cx="32" cy="24" rx="26" ry="12" fill="#B7A2FF" stroke="#9333EA" stroke-width="1.5"/>
+                <rect x="20" y="28" width="24" height="8" rx="2" fill="#9333EA"/>
+                <circle cx="32" cy="12" r="3" fill="#fff"/>
+              </svg>
+            </i>
+            <b>Full-Stack Dev</b>
+            <span>Next.js UI, real-time streaming & responsive CSS.</span>
+          </li>
+          <li style="--d:3">
+            <i class="hat">
+              <svg viewBox="0 0 64 48" width="60">
+                <path d="M14 32 Q32 14 50 32 Z" fill="#FFD23F" stroke="#D4AF37" stroke-width="1.5"/>
+                <rect x="10" y="30" width="44" height="6" rx="3" fill="#D4AF37"/>
+                <circle cx="32" cy="24" r="5" fill="#fff" opacity="0.8"/>
+              </svg>
+            </i>
+            <b>Data Scientist</b>
+            <span>Data profiling, benchmarks & RAG recall evaluation.</span>
+          </li>
+          <li style="--d:4">
+            <i class="hat">
+              <svg viewBox="0 0 64 48" width="60">
+                <polygon points="32,6 18,38 46,38" fill="#4F9E4A"/>
+                <path d="M22 28 L42 28" stroke="#FFD23F" stroke-width="3"/>
+                <path d="M26 18 L38 18" stroke="#FF6B4A" stroke-width="3"/>
+                <circle cx="32" cy="6" r="4" fill="#FF6B4A"/>
+                <path d="M16 38 Q10 44 14 48" stroke="#FFD23F" stroke-width="2" fill="none"/>
+              </svg>
+            </i>
+            <b>Prompt Hacker</b>
+            <span>Tested edge cases, eliminated hallucinations.</span>
+          </li>
+          <li style="--d:5">
+            <i class="hat">
+              <svg viewBox="0 0 64 48" width="60">
+                <rect x="18" y="10" width="28" height="24" rx="2" fill="#13233A"/>
+                <rect x="18" y="28" width="28" height="6" fill="#E1306C"/>
+                <ellipse cx="32" cy="34" rx="24" ry="5" fill="#13233A"/>
+              </svg>
+            </i>
+            <b>Ship & Deploy</b>
+            <span>Docker containers, Git CI/CD & live production.</span>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Stats -->
+      <div class="ll-end">
+        <ul class="ll-stats" id="llStats">
+          <li><b class="counter" data-target="500">&lt;500ms</b><span>Query Latency</span></li>
+          <li><b class="counter" data-target="45">45%</b><span>Accuracy Boost</span></li>
+          <li><b class="counter" data-target="100">100%</b><span>Production Ready</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6B. MY STACK — Interactive Gift Box Explosion ========== -->
+  <section class="stack-section" id="stack">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;justify-items:center">
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          My stack
+        </p>
+        <h2>Tools, models & production engines.</h2>
+        <p>The tech I use to engineer reliable systems. Tap the gift box to unpack.</p>
+      </div>
+
+      <div class="gift-arena" id="giftArena">
+        <!-- Exploded Icons Container -->
+        <div class="burst-grid" id="burstGrid">
+          <div class="tech-chip" style="--c:#3776AB;--dx:-280px;--dy:-160px"><span class="t-ic">🐍</span><b>Python</b></div>
+          <div class="tech-chip" style="--c:#000000;--dx:-200px;--dy:-220px"><span class="t-ic">▲</span><b>Next.js</b></div>
+          <div class="tech-chip" style="--c:#00A67E;--dx:-100px;--dy:-250px"><span class="t-ic">🦜</span><b>LangChain</b></div>
+          <div class="tech-chip" style="--c:#EE4C2C;--dx:0px;--dy:-260px"><span class="t-ic">🔥</span><b>PyTorch</b></div>
+          <div class="tech-chip" style="--c:#2496ED;--dx:100px;--dy:-250px"><span class="t-ic">🐳</span><b>Docker</b></div>
+          <div class="tech-chip" style="--c:#3ECF8E;--dx:200px;--dy:-220px"><span class="t-ic">⚡</span><b>Supabase</b></div>
+          <div class="tech-chip" style="--c:#FF4154;--dx:280px;--dy:-160px"><span class="t-ic">⚙️</span><b>Inngest</b></div>
+          <div class="tech-chip" style="--c:#009688;--dx:-240px;--dy:-90px"><span class="t-ic">🚀</span><b>FastAPI</b></div>
+          <div class="tech-chip" style="--c:#F37021;--dx:-150px;--dy:-130px"><span class="t-ic">🌲</span><b>XGBoost</b></div>
+          <div class="tech-chip" style="--c:#231F20;--dx:-50px;--dy:-140px"><span class="t-ic">📊</span><b>Kafka</b></div>
+          <div class="tech-chip" style="--c:#E25A1C;--dx:50px;--dy:-140px"><span class="t-ic">✨</span><b>Apache Spark</b></div>
+          <div class="tech-chip" style="--c:#336791;--dx:150px;--dy:-130px"><span class="t-ic">🐘</span><b>PostgreSQL</b></div>
+          <div class="tech-chip" style="--c:#FB542B;--dx:240px;--dy:-90px"><span class="t-ic">🦁</span><b>Brave API</b></div>
+          <div class="tech-chip" style="--c:#9333EA;--dx:-100px;--dy:-40px"><span class="t-ic">🎙️</span><b>Vapi.ai</b></div>
+          <div class="tech-chip" style="--c:#3B82F6;--dx:0px;--dy:-40px"><span class="t-ic">🌐</span><b>OpenRouter</b></div>
+          <div class="tech-chip" style="--c:#F2C811;--dx:100px;--dy:-40px"><span class="t-ic">📈</span><b>Power BI</b></div>
+        </div>
+
+        <!-- 3D Gift Box -->
+        <div class="gift-box" id="giftBox">
+          <div class="gift-glow" id="giftGlow"></div>
+          <div class="gift-lid" id="giftLid">
+            <div class="ribbon-bow">
+              <span class="bow-l"></span><span class="bow-r"></span><span class="bow-knot"></span>
+            </div>
+            <div class="lid-ribbon-v"></div>
+            <div class="lid-ribbon-h"></div>
+          </div>
+          <div class="gift-body">
+            <div class="body-ribbon-v"></div>
+            <div class="body-ribbon-h"></div>
+          </div>
+        </div>
+
+        <button class="unwrap-btn" id="unwrapBtn">
+          <span>🎁</span> Tap to unwrap
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Torn Paper Divider -->
+  <div class="torn-divider"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><path d="M0 0 L0 16 Q60 22 120 14 T240 20 T360 12 T480 22 T600 14 T720 20 T840 12 T960 24 T1080 14 T1200 20 L1200 0 Z" fill="#FFF1D9"/></svg></div>
+
+  <!-- ========== 7. ABOUT / DESK — "Calculated Chaos" ========== -->
+  <section class="life" id="about">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;justify-items:center">
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/></svg>
+          About
+        </p>
+        <h2>Calculated chaos.</h2>
+        <p>B.Tech Data Science '26. Based between Lucknow, Jaipur, and Hyderabad. When I'm not training models, I'm usually making noise.</p>
+      </div>
+
+      <div class="desk" id="desk">
+        
+        <!-- About card (Lined notebook paper) -->
+        <div class="item about pinned" style="left:26%;top:8%;--r:-2deg;--pc:#2F7FD8">
+          <p class="ab-k">OFF THE CLOCK</p>
+          <h4>Hi, I'm Aaryan. Not the terminal version.</h4>
+          <b>Things I can't stop doing</b>
+          <ul>
+            <li>Prompting LLMs at 3 AM</li>
+            <li>Diving into new AI papers & LangGraph tools</li>
+            <li>Late-night coding playlists on repeat</li>
+            <li>Travelling between Lucknow, Jaipur & Hyderabad</li>
+          </ul>
+          <b>When I'm not in VS Code</b>
+          <ul>
+            <li>Spotify Lo-Fi / Phonk is on. Always.</li>
+            <li>Asking "can an AI agent do this faster?"</li>
+          </ul>
+        </div>
+
+        <!-- Polaroid 1: Aaryan avatar photo -->
+        <div class="item polaroid pinned" style="left:5%;top:8%;--r:-5deg;--pc:#E4402A">
+          <div class="pol-img" style="aspect-ratio:1;background:linear-gradient(135deg,#2F7FD8,#60A5FA);border-radius:2px;display:grid;place-items:center;color:#fff;font-size:62px">
+            👨‍💻
+          </div>
+          <span class="pol-cap">me, probably mid-debug</span>
+        </div>
+
+        <!-- Polaroid 2: MUJ Campus -->
+        <div class="item polaroid taped" style="left:56%;top:5%;--r:3deg">
+          <div class="pol-img" style="aspect-ratio:1;background:linear-gradient(135deg,#FFD23F,#F59E0B);border-radius:2px;display:grid;place-items:center;font-size:52px">
+            🏛️
+          </div>
+          <span class="pol-cap">MUJ Jaipur campus</span>
+        </div>
+
+        <!-- Polaroid 3: Hackathon / IDEA2IPR Top 20 -->
+        <div class="item polaroid taped" style="left:74%;top:9%;--r:-3deg">
+          <div class="pol-img" style="aspect-ratio:1;background:linear-gradient(135deg,#B7A2FF,#9333EA);border-radius:2px;display:grid;place-items:center;font-size:52px">
+            🏆
+          </div>
+          <span class="pol-cap">IDEA2IPR Top 20 Finalist</span>
+        </div>
+
+        <!-- Music player scrap -->
+        <div class="item" style="left:52%;top:35%;--r:5deg;z-index:5">
+          <div style="width:165px;height:165px;border-radius:20px;background:linear-gradient(135deg,#1DB954,#1ED760);padding:20px;box-sizing:border-box;color:#fff;box-shadow:0 20px 30px -16px rgba(29,185,84,0.5);display:flex;flex-direction:column;justify-content:space-between">
+            <div style="display:flex;align-items:center;gap:6px">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.5 14.5a.75.75 0 0 1-1.05.25c-2.88-1.76-6.5-2.16-10.77-1.19a.75.75 0 1 1-.33-1.46c4.68-1.07 8.68-.62 11.9 1.35a.75.75 0 0 1 .25 1.05zm1.5-3.34a.94.94 0 0 1-1.3.31c-3.3-2-8.32-2.58-12.22-1.4a.94.94 0 1 1-.55-1.8c4.46-1.35 10-.7 13.76 1.59a.94.94 0 0 1 .31 1.3zm.13-3.48c-3.95-2.35-10.47-2.56-14.25-1.41a1.13 1.13 0 0 1-.66-2.16c4.34-1.32 11.53-1.07 16.08 1.63a1.13 1.13 0 0 1-1.17 1.94z"/></svg>
+            </div>
+            <div>
+              <div style="font-weight:800;font-size:16px">Coding Flow</div>
+              <div style="font-size:12px;opacity:0.9">Spotify · Lo-Fi Beats</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vinyl record peeking out -->
+        <div class="item" style="left:60%;top:40%;--r:0deg;z-index:4">
+          <div class="vinyl-disc" style="width:105px;height:105px;border-radius:50%;background:radial-gradient(circle,#333 15%,#111 16%,#333 17%,#111 40%,#333 41%,#111 42%,#222 100%);box-shadow:0 8px 16px -8px rgba(0,0,0,0.5)"></div>
+        </div>
+
+        <!-- Polaroid: Deepija / Hyderabad -->
+        <div class="item polaroid pinned" style="left:4%;top:50%;--r:4deg;--pc:#4F9E4A">
+          <div class="pol-img" style="aspect-ratio:1;background:linear-gradient(135deg,#34D399,#059669);border-radius:2px;display:grid;place-items:center;font-size:52px">
+            🏢
+          </div>
+          <span class="pol-cap">Deepija Telecom, Hyderabad</span>
+        </div>
+
+        <!-- Scrap note -->
+        <div class="item scrap pinned" style="left:12%;top:65%;--r:-6deg;--pc:#9333EA">
+          <svg viewBox="0 0 120 50"><text x="10" y="25" font-family="Gaegu, cursive" font-size="16" font-weight="700" fill="#13233A">user #1:</text><text x="10" y="45" font-family="Gaegu, cursive" font-size="16" font-weight="700" fill="#13233A">myself</text></svg>
+          <span>🤖</span>
+        </div>
+
+        <!-- Coffee photo -->
+        <div class="item polaroid" style="left:47%;top:12%;--r:-4deg">
+          <div class="pol-img" style="aspect-ratio:1;background:linear-gradient(135deg,#D4A373,#A0785A);border-radius:2px;display:grid;place-items:center;font-size:52px">
+            ☕
+          </div>
+          <span class="pol-cap">2 AM deployment fuel</span>
+        </div>
+
+        <!-- Handwritten note -->
+        <div class="item scrap" style="left:60%;top:22%;--r:2deg">
+          <svg viewBox="0 0 130 50"><text x="10" y="22" font-family="Gaegu, cursive" font-size="13" fill="#13233A">goal:</text><text x="10" y="42" font-family="Gaegu, cursive" font-size="15" font-weight="700" fill="#13233A">Zero Hallucination</text></svg>
+        </div>
+
+        <!-- Airline Boarding Pass -->
+        <div class="item ticket" style="left:7%;top:77%;--r:3deg">
+          <div class="tk-main">
+            <div class="tk-top">
+              <span class="tk-air">IndiGo</span>
+              <small>BOARDING PASS</small>
+            </div>
+            <div class="tk-route">
+              <div>
+                <b>DEL</b>
+                <span>New Delhi / LKO</span>
+              </div>
+              <i>
+                <svg viewBox="0 0 24 24" fill="#001B94"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+              </i>
+              <div style="text-align:right">
+                <b>HYD</b>
+                <span>Hyderabad (Internship)</span>
+              </div>
+            </div>
+            <div class="tk-meta">
+              <div><small>PASSENGER</small>Aaryan Srivastava</div>
+              <div><small>SEAT</small>14A</div>
+              <div><small>GATE</small>B04</div>
+            </div>
+          </div>
+          <div class="tk-stub">
+            <small>BOARDING PASS</small>
+            <div class="tk-bar"></div>
+          </div>
+        </div>
+
+        <!-- Sticky Note: 40 tabs open -->
+        <div class="item sticky" style="left:68%;top:60%;--r:4deg;--sc:#FFE98A;position:absolute;opacity:1;transform:rotate(4deg)">
+          <div style="font-family:var(--hand);font-size:20px;line-height:1.2">My brain has 40 tabs open.</div>
+          <small>OVERFITTING, MOSTLY CURIOUS.</small>
+        </div>
+
+        <div class="item" style="left:47%;top:54%;--r:0deg;z-index:3;pointer-events:none">
+          <span style="font:400 16px/1 var(--hand);color:rgba(19,35,58,0.5)">music is life</span>
+        </div>
+      </div>
+
+      <!-- ========== THE WALL — Marquee of Visitor Notes ========== -->
+      <div class="visitor-wall" id="visitorWall">
+        <div class="vw-head">
+          <p class="kicker">THE WALL</p>
+          <h3>Notes from friends, devs & founders.</h3>
+        </div>
+        <div class="marquee-track r1">
+          <div class="marquee-group">
+            <div class="vcard c-yellow"><b>@harsh_ai</b><p>"The sub-500ms RAG is ridiculously fast!"</p></div>
+            <div class="vcard c-pink"><b>@deepika_tech</b><p>"Deepija CRM automation saved us so many hours."</p></div>
+            <div class="vcard c-blue"><b>@manipal_alumni</b><p>"Proud of MUJ representation in IDEA2IPR!"</p></div>
+            <div class="vcard c-green"><b>@rohit_dev</b><p>"Vapi voice integration feels eerily realistic."</p></div>
+            <div class="vcard c-purple"><b>@tanmay_ml</b><p>"Clean SHAP explainability on EnerSight!"</p></div>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <div class="vcard c-yellow"><b>@harsh_ai</b><p>"The sub-500ms RAG is ridiculously fast!"</p></div>
+            <div class="vcard c-pink"><b>@deepika_tech</b><p>"Deepija CRM automation saved us so many hours."</p></div>
+            <div class="vcard c-blue"><b>@manipal_alumni</b><p>"Proud of MUJ representation in IDEA2IPR!"</p></div>
+            <div class="vcard c-green"><b>@rohit_dev</b><p>"Vapi voice integration feels eerily realistic."</p></div>
+            <div class="vcard c-purple"><b>@tanmay_ml</b><p>"Clean SHAP explainability on EnerSight!"</p></div>
+          </div>
+        </div>
+        <div class="marquee-track r2">
+          <div class="marquee-group reverse">
+            <div class="vcard c-blue"><b>@alex_founder</b><p>"Great engineer to work with. Shipped on time."</p></div>
+            <div class="vcard c-yellow"><b>@priya_ux</b><p>"Love how this portfolio doesn't make you rage quit!"</p></div>
+            <div class="vcard c-green"><b>@aravind_oci</b><p>"Oracle GenAI certification well deserved."</p></div>
+            <div class="vcard c-pink"><b>@kunal_sde</b><p>"Inngest async pipelines done right."</p></div>
+            <div class="vcard c-purple"><b>@shreya_ds</b><p>"Data Science excellence from Jaipur to Hyderabad."</p></div>
+          </div>
+          <div class="marquee-group reverse" aria-hidden="true">
+            <div class="vcard c-blue"><b>@alex_founder</b><p>"Great engineer to work with. Shipped on time."</p></div>
+            <div class="vcard c-yellow"><b>@priya_ux</b><p>"Love how this portfolio doesn't make you rage quit!"</p></div>
+            <div class="vcard c-green"><b>@aravind_oci</b><p>"Oracle GenAI certification well deserved."</p></div>
+            <div class="vcard c-pink"><b>@kunal_sde</b><p>"Inngest async pipelines done right."</p></div>
+            <div class="vcard c-purple"><b>@shreya_ds</b><p>"Data Science excellence from Jaipur to Hyderabad."</p></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Torn Paper Divider -->
+  <div class="torn-divider"><svg viewBox="0 0 1200 24" preserveAspectRatio="none"><path d="M0 0 L0 16 Q60 22 120 14 T240 20 T360 12 T480 22 T600 14 T720 20 T840 12 T960 24 T1080 14 T1200 20 L1200 0 Z" fill="#FFF8EC"/></svg></div>
+
+  <!-- ========== 8. CONTACT / FOOTER (Anime Sky & 3D Keycaps Dock) ========== -->
+  <section class="contact" id="contact">
+    <div class="sky-bg">
+      <img src="images/sky.jpg" alt="Anime Ghibli Sky" class="sky-img">
+    </div>
+
+    <div class="contact-content">
+      <h2 class="contact-title">
+        <span class="ln"><span>Let's build</span></span>
+        <span class="ln"><span>something</span></span>
+        <span class="ln"><span>nobody</span></span>
+        <span class="ln"><span class="rq2">rage quits.</span></span>
+      </h2>
+      <p class="contact-sub">Open to Software Developer, AI Engineer, and GenAI roles.<br>Full-time, internships, or high-impact projects. I reply fast.</p>
+
+      <!-- Tactile Icon Dock Container Card -->
+      <div class="dock-card">
+        <div class="contact-hint">
+          <span>psst, press 1, 2, 3, 4, 5 (or M, G, L, P, R) on your keyboard:</span>
+          <div class="keys">
+            <kbd>1 · M</kbd><kbd>2 · G</kbd><kbd>3 · L</kbd><kbd>4 · P</kbd><kbd>5 · R</kbd>
+          </div>
+        </div>
+
+        <!-- Annotations and 3D Keycaps -->
+        <div class="dock-row">
+          
+          <!-- Gmail [1 / M] -->
+          <div class="dock-item">
+            <span class="dock-note">Roles or a hello ↓</span>
+            <a href="mailto:aaryan.srivas@gmail.com" class="key-tile key-red" title="Press 1 or M to email">
+              <span class="key-lbl">1 · M</span>
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+            <span class="dock-sub">Gmail</span>
+          </div>
+
+          <!-- GitHub [2 / G] -->
+          <div class="dock-item">
+            <span class="dock-note">Code & repos ↓</span>
+            <a href="https://github.com" target="_blank" class="key-tile key-dark" title="Press 2 or G to view GitHub">
+              <span class="key-lbl">2 · G</span>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <span class="dock-sub">GitHub</span>
+          </div>
+
+          <!-- LinkedIn [3 / L] -->
+          <div class="dock-item">
+            <span class="dock-note">Let's connect ↓</span>
+            <a href="https://linkedin.com" target="_blank" class="key-tile key-blue" title="Press 3 or L to connect on LinkedIn">
+              <span class="key-lbl">3 · L</span>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <span class="dock-sub">LinkedIn</span>
+          </div>
+
+          <!-- Phone / Direct [4 / P] -->
+          <div class="dock-item">
+            <span class="dock-note">Direct call / chat ↓</span>
+            <a href="tel:+919335869895" class="key-tile key-green" title="Press 4 or P to call">
+              <span class="key-lbl">4 · P</span>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.41 11.41 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.41 11.41 0 0 0 .57 3.58 1 1 0 0 1-.25 1.02l-2.2 2.19z"/></svg>
+            </a>
+            <span class="dock-sub">+91 93358 69895</span>
+          </div>
+
+          <!-- Resume [5 / R] -->
+          <div class="dock-item">
+            <span class="dock-note">One-page PDF ↓</span>
+            <a href="Aaryan_Srivastava_Schineder.pdf" target="_blank" class="key-tile key-yellow" title="Press 5 or R to view Resume">
+              <span class="key-lbl">5 · R</span>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="#13233A"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            </a>
+            <span class="dock-sub">Resume</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Real Footer -->
+    <footer class="footer">
+      <div class="wrap footer-wrap">
+        <div class="footer-col">
+          <p class="footer-label">Direct email:</p>
+          <p class="footer-email"><a href="mailto:aaryan.srivas@gmail.com" style="color:#fff;text-decoration:none">aaryan.srivas@gmail.com</a></p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Education & Location:</p>
+          <p style="margin:0;font-weight:600;color:#fff">Manipal University Jaipur · Lucknow · Hyderabad</p>
+        </div>
+        <div class="footer-col">
+          <p class="footer-label">Resume download:</p>
+          <p style="margin:0"><a href="Aaryan_Srivastava_Schineder.pdf" target="_blank" style="color:#FFD23F;font-weight:700;text-decoration:none">Aaryan_Srivastava.pdf ↗</a></p>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="footer-copy">© 2026 Aaryan Srivastava. Built with way too many late nights.</p>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ========== MODAL CASE STUDY EXPANSION ========== -->
+  <div class="case-study-modal" id="caseStudyModal">
+    <div class="modal-card">
+      <div class="modal-top">
+        <button class="modal-back" id="modalBackBtn" title="Back to portfolio">← Back</button>
+        <div class="modal-tag" id="modalTag">CASE STUDY</div>
+      </div>
+      <div class="modal-content">
+        <h2 class="typewriter-title" id="modalTypewriterTitle"></h2>
+        <p class="modal-meta" id="modalMeta"></p>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="app.js?v=20261017c"></script>
+</body>
+</html>

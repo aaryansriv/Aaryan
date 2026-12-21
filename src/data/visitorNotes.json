@@ -1,0 +1,114 @@
+[
+  {
+    "id": "seed-01",
+    "name": "Rohan Verma",
+    "role": "SDE · Bengaluru",
+    "message": "Nice one!",
+    "color": "peach",
+    "createdAt": "Dec 18"
+  },
+  {
+    "id": "seed-02",
+    "name": "Ananya Iyer",
+    "role": "Product Designer",
+    "message": "Love the gift box reveal, super playful.",
+    "color": "mint",
+    "createdAt": "Dec 17"
+  },
+  {
+    "id": "seed-03",
+    "name": "Karan Malhotra",
+    "role": "MUJ '26",
+    "message": "Keep it up bhai 🔥",
+    "color": "sky",
+    "createdAt": "Dec 17"
+  },
+  {
+    "id": "seed-04",
+    "name": "Sneha Nair",
+    "role": "Data Analyst",
+    "message": "Clean layout. Easy to scan.",
+    "color": "lavender",
+    "createdAt": "Dec 16"
+  },
+  {
+    "id": "seed-05",
+    "name": "Aditya Kulkarni",
+    "role": "Backend Dev",
+    "message": "Too good yaar, very smooth.",
+    "color": "butter",
+    "createdAt": "Dec 16"
+  },
+  {
+    "id": "seed-07",
+    "name": "Meera Deshmukh",
+    "role": "Frontend Eng",
+    "message": "That scribble navbar is sick!",
+    "color": "mint",
+    "createdAt": "Dec 15"
+  },
+  {
+    "id": "seed-08",
+    "name": "Siddharth Tiwari",
+    "role": "Lucknow",
+    "message": "Solid work Aaryan, all the best.",
+    "color": "sky",
+    "createdAt": "Dec 14"
+  },
+  {
+    "id": "seed-10",
+    "name": "Vikramaditya Rao",
+    "role": "ML Intern",
+    "message": "Checked out Mentara as well, neat stuff.",
+    "color": "lavender",
+    "createdAt": "Dec 13"
+  },
+  {
+    "id": "seed-11",
+    "name": "Ishaan Gupta",
+    "role": "B.Tech CSE",
+    "message": "Bro crazy animations!!",
+    "color": "peach",
+    "createdAt": "Dec 12"
+  },
+  {
+    "id": "seed-12",
+    "name": "Pooja Sharma",
+    "role": "UI/UX",
+    "message": "The rooftop vibe feels super cozy.",
+    "color": "mint",
+    "createdAt": "Dec 12"
+  },
+  {
+    "id": "seed-15",
+    "name": "Devansh Mishra",
+    "role": "Jaipur",
+    "message": "Best portfolio I've seen this week ngl.",
+    "color": "butter",
+    "createdAt": "Dec 9"
+  },
+  {
+    "id": "seed-17",
+    "name": "Nikhil Choudhary",
+    "role": "Friend",
+    "message": "W portfolio 🔥",
+    "color": "mint",
+    "createdAt": "Dec 7"
+  },
+  {
+    "id": "seed-20",
+    "name": "Kriti Khanna",
+    "role": "Hyderabad",
+    "message": "Liked the boarding pass detail haha.",
+    "color": "butter",
+    "createdAt": "Dec 4"
+  },
+  {
+    "id": "seed-26",
+    "name": "Manish Pandey",
+    "role": "Visitor",
+    "message": "Respect for shipping real apps.",
+    "color": "peach",
+    "createdAt": "Nov 21"
+  }
+]

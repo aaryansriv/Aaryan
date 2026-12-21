@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { journeyStops } from '../data/journeyData';
+import FlowButton from './FlowButton';
 
 export default function JourneySection() {
   const sectionRef = useRef(null);
@@ -314,9 +315,7 @@ export default function JourneySection() {
                   ))}
                 </ul>
                 <div className="jc-act">
-                  <a href="#work" className="cbtn" style={{ '--c': activeStop.color || '#2F7FD8', textDecoration: 'none', display: 'inline-block' }}>
-                    View shipped work →
-                  </a>
+                  <FlowButton href="#brands" text="View shipped work" size="sm" />
                 </div>
               </div>
             </div>

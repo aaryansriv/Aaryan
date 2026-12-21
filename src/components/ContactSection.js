@@ -97,14 +97,13 @@ export default function ContactSection({ isModalOpen }) {
 
       <div className="contact-content">
         <h2 className="contact-title" ref={titleRef}>
-          <span className="ln"><span>Let's build</span></span>
+          <span className="ln"><span>Let&apos;s build</span></span>
           <span className="ln"><span>something</span></span>
-          <span className="ln"><span>nobody</span></span>
-          <span className="ln"><span className="rq2">rage quits.</span></span>
+          <span className="ln"><span className="rq2">worth shipping.</span></span>
         </h2>
         <p className="contact-sub">
-          Open to Software Developer, AI Engineer, and GenAI roles.<br />
-          Full-time, internships, or high-impact projects. I reply fast.
+          Open to opportunities in Software Development, AI Engineering and Generative AI.<br />
+          Always excited to solve real problems and build meaningful products.
         </p>
 
         {/* Tactile Icon Dock Container Card */}

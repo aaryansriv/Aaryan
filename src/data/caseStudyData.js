@@ -96,5 +96,42 @@ export const caseStudyData = [
         ]
       }
     ]
+  },
+  {
+    tag: 'CASE STUDY',
+    title: 'FriendFrenzy: Social Polling & Frenzy AI',
+    meta: 'Next.js · TypeScript · Supabase · Clerk · Tailwind CSS · shadcn/ui · OpenRouter · Feb 2026',
+    sections: [
+      {
+        heading: 'Anonymous Polls Meet AI Commentary',
+        text: 'FriendFrenzy lets friend groups host anonymous frenzies, vote on humorous prompts, track standings, and share polls seamlessly over WhatsApp.'
+      },
+      {
+        heading: 'Core Architecture',
+        bullets: [
+          { bold: 'Frenzy AI Engine:', text: 'Powered by OpenRouter to generate custom verdicts, pair commentary, and group roasts from poll results.' },
+          { bold: 'Auth & Persistence:', text: 'Built with Clerk authentication and Supabase backend storage for real-time poll standings.' },
+          { bold: 'Modern UI:', text: 'Crafted in TypeScript, Next.js, Tailwind CSS, and shadcn/ui for fast mobile-first sharing.' }
+        ]
+      }
+    ]
+  },
+  {
+    tag: 'CASE STUDY',
+    title: '1026Lobby: Real-Time Multiplayer Card Game',
+    meta: 'Multiplayer Web Game · Live Lobbies · Card Packs · Leaderboards',
+    sections: [
+      {
+        heading: 'Real-Time Party Card Gameplay',
+        text: '1026Lobby brings friends into instant browser-based game lobbies with prompt-and-response card rounds, custom card packs, and live scoreboards.'
+      },
+      {
+        heading: 'Highlights',
+        bullets: [
+          { bold: 'Instant Match Rooms:', text: 'Create or join live lobbies with synchronized turn states and real-time round voting.' },
+          { bold: 'Custom Card Packs & Leaderboards:', text: 'Supports curated prompt/response decks and persistent match rankings.' }
+        ]
+      }
+    ]
   }
 ];

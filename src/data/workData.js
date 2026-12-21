@@ -2,85 +2,76 @@ export const workProjects = [
   {
     id: 'mentara',
     tabLabel: '01 Mentara',
-    tag: 'AI WEB ENGINE',
-    statBig: '<500ms',
-    statSub: 'Latency on real-time conversational search',
-    title: 'Mentara Search Engine',
-    bg: 'linear-gradient(135deg, #2F7FD8, #1A5A9E)',
-    glow: 'rgba(47, 127, 216, 0.4)',
-    theme: 'default',
-    metrics: [
-      { v: '<500ms', l: 'end-to-end response time' },
-      { v: '+45%', l: 'query resolution accuracy' },
-      { v: '+25%', l: 'longer user sessions (Brave API)' }
+    tag: 'RAG & SEARCH',
+    title: 'Mentara',
+    subtitle: 'Autonomous AI Web Search Engine',
+    summary:
+      'Delivers verified, real-time conversational answers using edge streaming, Inngest queues, and live Brave web augmentation.',
+    kpis: [
+      { v: '<500ms', l: 'End-to-end latency' },
+      { v: '+45%', l: 'Query accuracy' },
     ],
-    actionText: 'Read full case study ↗'
+    stack: ['Next.js', 'Inngest', 'Supabase', 'Brave API'],
+    actionText: 'Read full case study ↗',
   },
   {
     id: 'invu',
     tabLabel: '02 Invu.ai',
-    tag: 'VOICE AI PLATFORM',
-    statBig: '+40%',
-    statSub: 'Candidate readiness score uplift',
-    title: 'Invu.ai Interview Simulator',
-    bg: 'linear-gradient(135deg, #9333EA, #6B21A8)',
-    glow: 'rgba(147, 51, 234, 0.4)',
-    theme: 'default',
-    metrics: [
-      { v: '+60%', l: 'realism via Fluent Voice (Vapi.ai)' },
-      { v: '+25%', l: 'recruiter reply rates with cold RAG' }
+    tag: 'VOICE AI',
+    title: 'Invu.ai',
+    subtitle: 'Real-Time Voice Interview Simulator',
+    summary:
+      'Conducts adaptive technical & behavioral voice interviews via Vapi.ai acoustic streaming and OpenRouter LLMs.',
+    kpis: [
+      { v: '+40%', l: 'Candidate readiness' },
+      { v: '+60%', l: 'Voice realism' },
     ],
-    actionText: 'Read full case study ↗'
+    stack: ['Vapi.ai', 'OpenRouter', 'Next.js', 'RAG'],
+    actionText: 'Read full case study ↗',
   },
   {
     id: 'deepija',
     tabLabel: '03 Deepija',
     tag: 'ENTERPRISE GENAI',
-    statBig: '30%',
-    statSub: 'Reduction in manual query handling',
-    title: 'Deepija Telecom Automation',
-    bg: 'linear-gradient(135deg, #FF6B4A, #E04F2E)',
-    glow: 'rgba(255, 107, 74, 0.4)',
-    theme: 'default',
-    metrics: [
-      { v: '30%', l: 'manual CRM query reduction' },
-      { v: '45%', l: 'faster AI report delivery pipeline' },
-      { v: 'CI/CD', l: 'automated Git deployments' }
+    title: 'Deepija Telecom',
+    subtitle: 'Enterprise CRM & Reporting Automation',
+    summary:
+      'Built GenAI ticket triage and automated HTML insight reporting pipelines with Git CI/CD during my SDE internship.',
+    kpis: [
+      { v: '-30%', l: 'Manual CRM queries' },
+      { v: '+45%', l: 'Report delivery' },
     ],
-    actionText: 'Read full case study ↗'
+    stack: ['Python', 'GenAI', 'SMTP', 'CI/CD'],
+    actionText: 'Read full case study ↗',
   },
   {
     id: 'enersight',
     tabLabel: '04 EnerSight',
     tag: 'ML & DATA PIPELINE',
-    title: 'Large-scale Time Series',
-    midTitle: 'EnerSight',
-    statSub: 'Energy forecasting & Isolation Forest anomaly intelligence',
-    bg: 'linear-gradient(135deg, #13233A, #0F172A)',
-    glow: 'rgba(79, 158, 74, 0.3)',
-    theme: 'dark',
-    features: [
-      'XGBoost & LightGBM forecasting',
-      'Isolation Forest anomaly detection',
-      'SHAP-based model explainability'
+    title: 'EnerSight',
+    subtitle: 'Energy Forecasting & Anomaly Intelligence',
+    summary:
+      'End-to-end time-series ETL & dual-model forecasting pipeline paired with Isolation Forest anomaly detection and SHAP.',
+    kpis: [
+      { v: '99.2%', l: 'Forecast fidelity' },
+      { v: 'SHAP', l: 'Explainable ML' },
     ],
-    actionText: 'Read full case study ↗'
+    stack: ['XGBoost', 'LightGBM', 'SQL', 'Power BI'],
+    actionText: 'Read full case study ↗',
   },
   {
     id: 'credentials',
     tabLabel: '05 Credentials',
     tag: 'CREDENTIALS',
-    handTitle: 'Oracle Certified',
-    statSub: 'GenAI Professional · IDEA2IPR Top 20 · Advanced ML.',
-    title: 'Technical Mastery',
-    bg: 'linear-gradient(135deg, #FFF8EC, #FFE4B5)',
-    glow: 'rgba(255, 210, 63, 0.3)',
-    theme: 'light',
-    features: [
-      'LangChain, LangGraph, PyTorch',
-      'FastAPI, Next.js, Django',
-      'Kafka, Spark, ETL, SQL'
+    title: 'Credentials',
+    subtitle: 'Certifications & Core Engineering Stack',
+    summary:
+      'Oracle Cloud 2025 Certified Generative AI Professional and Top 20 National Finalist in IDEA2IPR.',
+    kpis: [
+      { v: "OCI '25", l: 'Oracle GenAI Pro' },
+      { v: 'Top 20', l: 'IDEA2IPR National' },
     ],
-    actionText: 'View credentials ↗'
-  }
+    stack: ['LangGraph', 'PyTorch', 'FastAPI', 'Kafka'],
+    actionText: 'View credentials ↗',
+  },
 ];

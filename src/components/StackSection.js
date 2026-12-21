@@ -1,108 +1,159 @@
 'use client';
 
-import { useState, useRef } from 'react';
-import gsap from 'gsap';
-import { stackChips } from '../data/stackData';
+import { useState } from 'react';
+import GiftReveal from './GiftReveal';
+import FlowButton from './FlowButton';
+
+const STACK_ICONS = [
+  {
+    name: 'Python',
+    src: '/images/logos/python.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #F1F5F9)',
+  },
+  {
+    name: 'TypeScript',
+    src: '/images/logos/typescript.svg',
+    bg: '#3178C6',
+    fullBleed: true,
+  },
+  {
+    name: 'Next.js',
+    src: '/images/logos/nextjs.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #E5E7EB)',
+  },
+  {
+    name: 'FastAPI',
+    src: '/images/logos/fastapi.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #ECFDF5)',
+  },
+  {
+    name: 'PyTorch',
+    src: '/images/logos/pytorch.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #FFF1EE)',
+  },
+  {
+    name: 'LangChain',
+    src: '/images/logos/langchain.svg',
+    bg: 'linear-gradient(145deg, #0D9488, #0F514A)',
+  },
+  {
+    name: 'LangGraph',
+    src: '/images/logos/langgraph.svg',
+    bg: 'linear-gradient(145deg, #4F46E5, #312E81)',
+  },
+  {
+    name: 'OpenRouter',
+    src: '/images/logos/openrouter.svg',
+    bg: 'linear-gradient(145deg, #2563EB, #1E3A8A)',
+  },
+  {
+    name: 'Supabase',
+    src: '/images/logos/supabase.svg',
+    bg: 'linear-gradient(145deg, #171A1F, #0B0D10)',
+  },
+  {
+    name: 'PostgreSQL',
+    src: '/images/logos/postgresql.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #EFF6FF)',
+  },
+  {
+    name: 'Kafka',
+    src: '/images/logos/kafka.svg',
+    bg: 'linear-gradient(145deg, #27272A, #121215)',
+  },
+  {
+    name: 'Spark',
+    src: '/images/logos/spark.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #FFF7ED)',
+  },
+  {
+    name: 'Docker',
+    src: '/images/logos/docker.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #F0F9FF)',
+  },
+  {
+    name: 'AWS',
+    src: '/images/logos/aws.svg',
+    bg: 'linear-gradient(145deg, #FFFFFF, #F8FAFC)',
+    pad: '10px',
+  },
+  {
+    name: 'Databricks',
+    src: '/images/logos/databricks.svg',
+    bg: 'linear-gradient(145deg, #FF3621, #B91C1C)',
+  },
+  {
+    name: 'Power BI',
+    src: '/images/logos/powerbi.svg',
+    bg: 'linear-gradient(145deg, #24211A, #14120E)',
+  },
+];
 
 export default function StackSection() {
   const [isUnwrapped, setIsUnwrapped] = useState(false);
-  const [isAnticipating, setIsAnticipating] = useState(false);
-  const arenaRef = useRef(null);
-
-  const handleUnwrap = () => {
-    if (isUnwrapped || isAnticipating) return;
-    setIsAnticipating(true);
-
-    setTimeout(() => {
-      setIsAnticipating(false);
-      setIsUnwrapped(true);
-
-      if (arenaRef.current) {
-        const chips = arenaRef.current.querySelectorAll('.tech-chip');
-        gsap.fromTo(chips, {
-          scale: 0.1,
-          y: 40,
-          opacity: 0,
-        }, {
-          scale: 1,
-          y: 0,
-          opacity: 1,
-          duration: 0.8,
-          stagger: 0.04,
-          ease: 'back.out(1.8)',
-        });
-      }
-    }, 550);
-  };
 
   return (
     <section className="stack-section" id="stack">
       <div className="wrap">
         <div className="sec-head" style={{ textAlign: 'center', justifyItems: 'center' }}>
           <p className="kicker">
-            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
             My stack
           </p>
-          <h2>Tools, models & production engines.</h2>
-          <p>The tech I use to engineer reliable systems. Tap the gift box to unpack.</p>
+          <h2>Everything I build with, unwrapped.</h2>
+          <p>Sixteen core tools across AI, backend, data pipelines &amp; cloud. Tap the box to unpack.</p>
         </div>
 
-        <div className={`gift-arena ${isUnwrapped ? 'unwrapped' : ''}`} id="giftArena" ref={arenaRef}>
-          {/* Exploded Icons Container */}
-          <div className="burst-grid" id="burstGrid">
-            {stackChips.map(chip => (
-              <div
-                key={chip.name}
-                className="tech-chip"
-                style={{
-                  '--c': chip.color,
-                  '--dx': chip.dx,
-                  '--dy': chip.dy,
-                }}
-              >
-                <span className="t-ic">{chip.icon}</span>
-                <b>{chip.name}</b>
-              </div>
-            ))}
-          </div>
-
-          {/* 3D Gift Box */}
-          <div
-            className={`gift-box ${isAnticipating ? 'anticipate' : ''}`}
-            id="giftBox"
-            onClick={handleUnwrap}
-            style={{ cursor: isUnwrapped ? 'default' : 'pointer' }}
-            title={isUnwrapped ? 'Unwrapped!' : 'Click to unwrap my stack!'}
+        <div className={`gift-reveal-stage ${isUnwrapped ? 'is-open' : ''}`}>
+          <div className="gr-light-beam" aria-hidden="true" />
+          <GiftReveal
+            open={isUnwrapped}
+            onOpenChange={setIsUnwrapped}
+            color="#162447"
+            ribbonColor="#5C85FF"
+            glowColor="#5C85FF"
+            size={155}
+            speed={1}
+            label={isUnwrapped ? 'Close stack gift box' : 'Unwrap tech stack gift box'}
           >
-            <div className="gift-glow" id="giftGlow"></div>
-            <div className="gift-lid" id="giftLid">
-              <div className="ribbon-bow">
-                <span className="bow-l"></span>
-                <span className="bow-r"></span>
-                <span className="bow-knot"></span>
-              </div>
-              <div className="lid-ribbon-v"></div>
-              <div className="lid-ribbon-h"></div>
+            <div className="gr-app-grid" role="list" aria-label="Tech stack tools">
+              {STACK_ICONS.map((tool, idx) => (
+                <div
+                  key={tool.name}
+                  className="gr-app-item"
+                  role="listitem"
+                  style={{ '--icon-i': idx }}
+                >
+                  <div
+                    className="gr-app-tile"
+                    style={{
+                      background: tool.bg,
+                      padding: tool.fullBleed ? 0 : tool.pad || '11px',
+                      overflow: 'hidden',
+                    }}
+                  >
+                    <img
+                      src={tool.src}
+                      alt={tool.name}
+                      className="gr-app-img"
+                      loading="eager"
+                      decoding="async"
+                    />
+                  </div>
+                  <span className="gr-app-label">{tool.name}</span>
+                </div>
+              ))}
             </div>
-            <div className="gift-body">
-              <div className="body-ribbon-v"></div>
-              <div className="body-ribbon-h"></div>
-            </div>
-          </div>
+          </GiftReveal>
 
-          <button
-            className="unwrap-btn"
+          <FlowButton
             id="unwrapBtn"
-            onClick={handleUnwrap}
-            disabled={isUnwrapped}
-            style={{ pointerEvents: isUnwrapped ? 'none' : 'auto' }}
-          >
-            {isUnwrapped ? (
-              <><span>✨</span> Unwrapped!</>
-            ) : (
-              <><span>🎁</span> Tap to unwrap</>
-            )}
-          </button>
+            text={isUnwrapped ? 'Close box' : 'Tap to unwrap'}
+            variant="accent"
+            onClick={() => setIsUnwrapped((prev) => !prev)}
+          />
         </div>
       </div>
     </section>

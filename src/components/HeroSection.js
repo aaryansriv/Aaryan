@@ -160,23 +160,8 @@ export default function HeroSection() {
         <div className="hero-copy" id="heroCopy" ref={heroCopyRef}>
           <p className="hey">👋 hey, I'm Aaryan</p>
           <h1>
-            <span className="ln"><span style={{ '--dl': '1.7s' }}>Engineering AI so you</span></span>
-            <span className="ln">
-              <span style={{ '--dl': '1.9s' }}>
-                don't{' '}
-                <span
-                  className="rq"
-                  style={{
-                    '--b': "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cpath d='M7 33C18 12 58 8 108 9c42 1 78-2 87 14 5 11-4 24-35 27-40 4-100 5-137 1C6 49 1 43 7 33z' fill='%23FFD23F'/%3E%3C/svg%3E\")"
-                  }}
-                >
-                  rage quit.
-                  <svg viewBox="0 0 200 30" className="rage-svg">
-                    <path d="M10 18C40 8 80 6 120 10s60 8 80 4" />
-                  </svg>
-                </span>
-              </span>
-            </span>
+            <span className="ln"><span style={{ '--dl': '1.7s' }}>Software by foundation.</span></span>
+            <span className="ln"><span style={{ '--dl': '1.9s' }}>AI by curiosity. Builder by nature.</span></span>
           </h1>
           <p className="sub">
             GenAI & Full-Stack Developer. B.Tech Data Science @ Manipal University Jaipur.<br />

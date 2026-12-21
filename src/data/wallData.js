@@ -1,15 +1,16 @@
-export const marqueeRow1 = [
-  { handle: '@harsh_ai', text: '"The sub-500ms RAG is ridiculously fast!"', color: 'c-yellow' },
-  { handle: '@deepika_tech', text: '"Deepija CRM automation saved us so many hours."', color: 'c-pink' },
-  { handle: '@manipal_alumni', text: '"Proud of MUJ representation in IDEA2IPR!"', color: 'c-blue' },
-  { handle: '@rohit_dev', text: '"Vapi voice integration feels eerily realistic."', color: 'c-green' },
-  { handle: '@tanmay_ml', text: '"Clean SHAP explainability on EnerSight!"', color: 'c-purple' }
+export const NOTE_COLORS = [
+  { id: 'peach', label: 'Peach', hex: '#FDE2BE' },
+  { id: 'mint', label: 'Mint', hex: '#CBEFD8' },
+  { id: 'lavender', label: 'Lavender', hex: '#DCD1FF' },
+  { id: 'sky', label: 'Sky', hex: '#CFE4FF' },
+  { id: 'butter', label: 'Butter', hex: '#FFF0A6' },
 ];
 
-export const marqueeRow2 = [
-  { handle: '@alex_founder', text: '"Great engineer to work with. Shipped on time."', color: 'c-blue' },
-  { handle: '@priya_ux', text: '"Love how this portfolio doesn\'t make you rage quit!"', color: 'c-yellow' },
-  { handle: '@aravind_oci', text: '"Oracle GenAI certification well deserved."', color: 'c-green' },
-  { handle: '@kunal_sde', text: '"Inngest async pipelines done right."', color: 'c-pink' },
-  { handle: '@shreya_ds', text: '"Data Science excellence from Jaipur to Hyderabad."', color: 'c-purple' }
-];
+export const HOST_NOTE = {
+  id: 'host-aaryan',
+  name: 'Aaryan Srivastava',
+  role: 'Portfolio Host · Lucknow',
+  message: 'Thanks for stopping by! Drop feedback, say hi, or share what you are building — it goes straight on the wall.',
+  color: 'butter',
+  createdAt: 'Pinned',
+};

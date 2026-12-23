@@ -321,23 +321,7 @@ export default function JourneySection() {
             </div>
           </div>
 
-          {/* Compass */}
-          <div className={`compass ${isCompassVisible ? 'in' : ''}`} id="compass" ref={compassRef}>
-            <svg viewBox="0 0 108 108">
-              <circle cx="54" cy="54" r="50" fill="none" stroke="rgba(19,35,58,0.1)" strokeWidth="1"/>
-              <text x="54" y="14" textAnchor="middle" fill="var(--ink)" fontSize="12" fontWeight="700" fontFamily="var(--sans)">N</text>
-              <text x="98" y="58" textAnchor="middle" fill="rgba(19,35,58,0.4)" fontSize="11" fontFamily="var(--sans)">E</text>
-              <text x="54" y="102" textAnchor="middle" fill="rgba(19,35,58,0.4)" fontSize="11" fontFamily="var(--sans)">S</text>
-              <text x="10" y="58" textAnchor="middle" fill="rgba(19,35,58,0.4)" fontSize="11" fontFamily="var(--sans)">W</text>
-              <g className="needle">
-                <polygon points="54,20 50,54 58,54" fill="#FF6B4A"/>
-                <polygon points="54,88 50,54 58,54" fill="#2F7FD8"/>
-                <circle cx="54" cy="54" r="5" fill="#fff" stroke="rgba(19,35,58,0.15)" strokeWidth="1"/>
-              </g>
-            </svg>
-          </div>
-
-          {/* Timeline dots (Matching Reference Image 2) */}
+          {/* Timeline dots */}
           <div className="jtl" id="jtl">
             <ol>
               {journeyStops.map((stop, i) => (
@@ -358,7 +342,6 @@ export default function JourneySection() {
                 </li>
               ))}
             </ol>
-            <span className="yr">2021 → now</span>
           </div>
         </div>
       </div>

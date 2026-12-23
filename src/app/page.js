@@ -3,6 +3,8 @@
 import { useState } from 'react';
 import SmoothScroll from '../components/SmoothScroll';
 import FloatingNav from '../components/FloatingNav';
+import BackgroundAudio from '../components/BackgroundAudio';
+import CursorDotTrail from '../components/CursorDotTrail';
 import HeroScene from '../components/HeroScene';
 import StorySection from '../components/StorySection';
 import JourneySection from '../components/JourneySection';
@@ -12,6 +14,7 @@ import StackSection from '../components/StackSection';
 import AboutDeskSection from '../components/AboutDeskSection';
 import VisitorWallSection from '../components/VisitorWallSection';
 import ContactSection from '../components/ContactSection';
+import HalftoneWordmarkFooter from '../components/HalftoneWordmarkFooter';
 import CaseStudyModal from '../components/CaseStudyModal';
 import TornDivider from '../components/TornDivider';
 
@@ -21,6 +24,8 @@ export default function Home() {
   return (
     <SmoothScroll>
       <FloatingNav />
+      <BackgroundAudio />
+      <CursorDotTrail />
 
       <main>
         {/* 1. Rooftop Twilight / Hero */}
@@ -62,8 +67,16 @@ export default function Home() {
         {/* Divider: Wall → Contact */}
         <TornDivider direction="up" fill="var(--sky-edge)" />
 
-        {/* 8. Contact & Footer */}
+        {/* 8. Contact */}
         <ContactSection isModalOpen={activeCaseStudy !== null} />
+
+        {/* 9. Halftone Wordmark Footer */}
+        <HalftoneWordmarkFooter
+          wordmark="Thankyou"
+          label="Aaryan Srivastava"
+          meta="©2026 · Lucknow / Jaipur / Hyderabad"
+          palette={{ background: '#0c0c0b', ink: '#f0ece3', warm: '#FFD23F' }}
+        />
       </main>
 
       {/* Case Study Modal */}

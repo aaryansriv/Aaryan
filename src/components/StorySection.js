@@ -93,26 +93,19 @@ export default function StorySection() {
                 How I got here
               </p>
               <p className="tell" id="storyTell" ref={tellRef}>
-                <span className="w">I</span> <span className="w">started</span> <span className="w">in</span>{' '}
-                <span className="w hl b-sky annot-gear">data science<span className="gear-icon">⚙️</span></span>
+                <span className="w">Lucknow</span> <span className="w">raised</span> <span className="w">me,</span>{' '}
+                <span className="w hl b-sky">the internet educated me</span>
                 <span className="w">,</span>{' '}
-                <span className="w">learning</span>{' '}
-                <span className="w annot-oval">
-                  <svg className="oval-svg" viewBox="0 0 160 50"><ellipse cx="80" cy="25" rx="76" ry="20" fill="none" stroke="#EF4444" strokeWidth="2.5" strokeDasharray="350" strokeDashoffset="350"/></svg>
-                  how models think.
-                </span>{' '}
-                <span className="w">Then</span> <span className="w">I</span> <span className="w">got</span>{' '}
-                <span className="w">obsessed</span> <span className="w">with</span>{' '}
-                <span className="w hl b-sun">shipping real AI</span>{' '}
-                <span className="w">that</span> <span className="w">people</span> <span className="w">love.</span>{' '}
-                <span className="w">So</span> <span className="w">I</span>{' '}
-                <span className="w">bridged</span>{' '}
-                <span className="w hl b-lilac annot-asterisk">GenAI &amp; code<span className="asterisk-icon">✱</span></span>
-                <span className="w">,</span>{' '}
-                <span className="w">and</span> <span className="w">I've</span> <span className="w">been</span>{' '}
-                <span className="w">fixing</span>{' '}
-                <span className="w hl b-coral">slow, brittle AI</span>{' '}
-                <span className="w">ever</span> <span className="w">since.</span>
+                <span className="w">and</span> <span className="w">the</span> <span className="w">thought</span>{' '}
+                <span className="w">of</span>{' '}
+                <span className="w hl b-sun">&ldquo;what if I built that?&rdquo;</span>{' '}
+                <span className="w">keeps</span> <span className="w">me</span>{' '}
+                <span className="w">unnecessarily</span> <span className="w">busy.</span>{' '}
+                <span className="w">I</span> <span className="w">enjoy</span>{' '}
+                <span className="w">building</span> <span className="w">software,</span>{' '}
+                <span className="w hl b-lilac">experimenting with AI</span>{' '}
+                <span className="w">and</span> <span className="w">defending</span>{' '}
+                <span className="w hl b-coral">Lucknow&apos;s biryani supremacy.</span>
               </p>
             </div>
 
@@ -124,21 +117,25 @@ export default function StorySection() {
                   <svg viewBox="0 0 36 24" width="24" height="16" aria-hidden="true"><path d="M4 12 Q20 4 30 16 M24 16 L30 16 L30 10" fill="none" stroke="#FF6B4A" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
                 </span>
                 <div className="sticky" id="sticky1" ref={sticky1Ref} style={{ '--r': '-3deg', '--sc': '#FFE98A' }}>
-                  MUJ Data Science &apos;26.<br />Oracle GenAI Certified.
-                  <small>CLASS OF 2026</small>
+                  <strong className="sticky-title">Professionally curious.</strong>
+                  <span className="sticky-body">CSE graduate, former SDE intern and habitual tinkerer.</span>
+                  <small>MUJ &apos;26</small>
                 </div>
                 <div className="sticky" id="sticky2" ref={sticky2Ref} style={{ '--r': '3deg', '--sc': '#FFD2CE' }}>
-                  Deepija SDE Intern.<br />Every pipeline shipped.
-                  <small>GENAI AUTOMATION</small>
+                  <strong className="sticky-title">Deepija Telecom</strong>
+                  <span className="sticky-body">My first encounter with code that someone actually paid me to write.</span>
+                  <small>SOFTWARE DEV INTERN</small>
                 </div>
                 <div className="sticky" id="sticky3" ref={sticky3Ref} style={{ '--r': '-2deg', '--sc': '#D6E8FF' }}>
-                  Systems I&apos;ve shipped:
+                  <strong className="sticky-title">My side projects</strong>
+                  <span className="sticky-body">Apparently, hobbies need databases now.</span>
                   <div className="st-lg">
                     <span className="pill-chip" style={{ background: '#2F7FD8', color: '#fff' }}>Mentara</span>
                     <span className="pill-chip" style={{ background: '#9333EA', color: '#fff' }}>Invu.ai</span>
-                    <span className="pill-chip" style={{ background: '#FF6B4A', color: '#fff' }}>EnerSight</span>
+                    <span className="pill-chip" style={{ background: '#0F172A', color: '#fff' }}>1026 Lobby</span>
+                    <span className="pill-chip" style={{ background: '#FF6B4A', color: '#fff' }}>FriendFrenzy</span>
                   </div>
-                  <small>RAG &amp; LLM ENGINES</small>
+                  <small>PROJECTS I&apos;VE BUILT</small>
                 </div>
               </div>
             </div>

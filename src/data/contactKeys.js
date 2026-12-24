@@ -54,7 +54,7 @@ export const contactTiles = [
     note: 'My resume, one click away.',
     sub: '',
     notePos: 'bottom',
-    href: '/Aaryan_Srivastava_Schineder.pdf',
+    href: '/Aaryan_Srivastava_.pdf',
     className: 'key-yellow',
     target: '_blank',
     iconType: 'resume',

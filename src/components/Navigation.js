@@ -96,7 +96,7 @@ export default function Navigation() {
       })}
       <div className="sep"></div>
       <a
-        href="/Aaryan_Srivastava_Schineder.pdf"
+        href="/Aaryan_Srivastava_.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="cta"

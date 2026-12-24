@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 const AUDIO_SRC = '/amplify_music-jazz-cafe-music-neon-drizzle-337650.mp3';
-const DEFAULT_VOLUME = 0.32;
+const DEFAULT_VOLUME = 0.16;
 
 export default function BackgroundAudio() {
   const audioRef = useRef(null);

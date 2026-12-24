@@ -172,7 +172,7 @@ export default function FloatingNav() {
       <div className="sep" aria-hidden="true" />
 
       <FlowButton
-        href="/Aaryan_Srivastava_Schineder.pdf"
+        href="/Aaryan_Srivastava_.pdf"
         target="_blank"
         rel="noopener noreferrer"
         text="Resume"
